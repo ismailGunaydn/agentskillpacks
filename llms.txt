@@ -1,0 +1,120 @@
+# Agent Skill Packs: official index
+
+> GitHub Pages index of agentskillpacks.com: 67 Claude Code skill packs, templates and toolkits sold on Gumroad and Polar, free seller tools, books, guides and blog posts. Run by İsmail Günaydın, Istanbul. The site is the source of truth for prices.
+
+## Products
+
+- [Cadence Studio: desk stretch timer, running metronome and 20-20-20 eye breaks](https://www.agentskillpacks.com/products/guided-cadence-studio): Three quiet offline browser timers: 3 desk stretch routines with a 28-day streak grid, a 150-190 SPM running metronome, and 20-20-20 eye breaks.
+- [DeckCraft Studio: Deck and Pergola Lumber Cut-List and Cost Estimator](https://www.agentskillpacks.com/products/deckcraft-cutlist): Estimate joists, deck boards, concrete bags, hangers, and rough cost for a rectangular backyard deck and pergola offline before going to the lumber yard.
+- [RoomCraft Studio: Catch Kitchen and Room Layout Mistakes Before You Order](https://www.agentskillpacks.com/products/roomcraft-studio): Check kitchen aisles, island stool gaps, bed walkways and paint or flooring waste before signing a remodel quote, by hand or with an offline HTML planner.
+- [Job Search War Room: offline pipeline, resume keyword check and STAR story bank](https://www.agentskillpacks.com/products/job-search-war-room): Check resume keywords against any job ad locally, track applications across 5 stages, and keep STAR interview stories in one offline file.
+- [RelocateIQ: Compare 25 Cities by What You Save Each Month After Rent and Tax](https://www.agentskillpacks.com/products/relocate-iq): Rank 25 global cities by estimated monthly net savings after tax, rent, and living costs for your income and household offline. Planning estimates only.
+- [Home Repair Forecaster: 10-year replacement plan and monthly savings goal](https://www.agentskillpacks.com/products/home-repair-forecaster): Estimate when your roof, HVAC, and water heater will fail, adjust for inflation, and set your monthly home repair reserve offline.
+- [Kids Coloring & Card Studio: offline coloring and printable cards, no ads](https://www.agentskillpacks.com/products/kids-coloring-card-studio): A calm, offline HTML coloring studio for kids with 8 protected-outline templates, 16 crayons, 4 stamps, 20-step undo, and A4/Letter card printing.
+- [CareLog Offline: Private Child Therapy & Senior Health Log for Caregivers](https://www.agentskillpacks.com/products/carelog-offline): Log child therapy milestones, triggers and senior blood pressure, glucose and meds offline, then print one clean visit sheet. Not medical advice.
+- [Travel Itinerary OS: offline trip plan, packing list and group bill splitter](https://www.agentskillpacks.com/products/travel-itinerary-os): Keep PNR booking codes and hotel addresses readable in airplane mode, pack with 3 presets, and settle multi-currency group bills cleanly.
+- [NotchTone Lab: Match Your Ringing Pitch and Make Notched Noise WAV Files](https://www.agentskillpacks.com/products/notchtone-lab): Match a pitch between 250 and 13,000 Hz at low volume and export notched noise WAV loops offline. Audio utility, not a medical device.
+- [PrivacyPurge: Data Broker Opt-Out Tracker and Deletion Request Letter Generator](https://www.agentskillpacks.com/products/privacy-purge): Track opt-outs across 55 data brokers with December 2026 links and generate GDPR or CCPA deletion letters offline without uploading your personal details.
+- [SparkDeck: 160-Card Date Night and Conversation Deck for Couples](https://www.agentskillpacks.com/products/sparkdeck-couples): Break out of routine small talk with 160 adult couple conversation and date-night cards across 4 moods in one ad-free offline browser file.
+- [Family TV Party Box: 4 Offline Big-Screen Party Games for Game Night](https://www.agentskillpacks.com/products/family-tv-party-box): Turn your TV into 4 offline family party games for up to 6 teams using one laptop HTML file, with zero guest phones or app installs.
+- [BoundaryCraft Studio: Workplace Boundary Scripts for Hard Conversations](https://www.agentskillpacks.com/products/boundarycraft-studio): Push back on last-minute deadlines, after-hours messages and scope creep with clear, HR-safe wording, plus an offline draft tone analyzer in one HTML file.
+- [FlockCare Poultry Studio: coop sizing, symptom checks and egg costs](https://www.agentskillpacks.com/products/flockcare-poultry-studio): Size your coop and run by breed, check 8 non-veterinary warning signs, and track real cost per dozen eggs in one offline file.
+- [Conversion Rate Domination Suite: CRO Audit Claude Skills](https://www.agentskillpacks.com/products/conversion-rate-domination): Visitors arrive, nobody buys. Learn a funnel leak audit you can run by hand with free tools, then see eight CRO skills that run the same checks for you.
+- [ExitPath: Subscription Cost Calculator and Cancel Plan for Software You Rent](https://www.agentskillpacks.com/products/exitpath-saas-detox): See what recurring software subscriptions cost over 1, 5, and 10 years and track data exports, local replacements, and cancellations offline.
+- [Weekly KPI Report Builder: 1-page scorecard for clinics and agencies](https://www.agentskillpacks.com/products/weekly-kpi-report): Turn six weekly clinic or agency numbers into a branded 1-page executive PDF with week-over-week deltas, RAG badges, and a chart offline.
+- [HostDirect Guidebook: Guest Welcome Guide Builder for Short-Term Rental Hosts](https://www.agentskillpacks.com/products/host-guidebook-builder): Create a mobile-friendly vacation rental welcome page with Wi-Fi, check-in steps, local picks, and a direct-booking savings note in one offline HTML file.
+- [CosmeticComply EU/UK: Offline PIF, INCI Label and Allergen Workbench](https://www.agentskillpacks.com/products/cosmeticcomply-eu-uk): Organize EU/UK cosmetic PIF checklists, sort legal INCI labels, screen 33 fragrance allergens and track PPWR/EPR offline in one HTML file.
+- [AI CFO Toolkit: Claude Code Finance Skills for Founders](https://www.agentskillpacks.com/products/ai-cfo-toolkit): Runway is cash divided by monthly net burn. Work it out by hand, add CAC, LTV and payback, then get a CFO briefing from your QuickBooks exports.
+- [TaxVault Ledger: Offline Crypto Gains and Freelance Tax Reserve Tracker](https://www.agentskillpacks.com/products/taxvault-ledger): Match crypto lots with FIFO or LIFO, split short and long holding periods, and estimate quarterly freelance tax reserves locally without exchange logins.
+- [BeautyPro Studio: Pricing, Earnings and Client Formula Log for Solo Pros](https://www.agentskillpacks.com/products/beautypro-studio): Calculate your minimum hourly rate from suite rent, taxes and backbar costs, spot underpriced services and log client formulas offline.
+- [AI Agency Launch Kit: Start an AI SEO Agency with Claude](https://www.agentskillpacks.com/products/ai-agency-launch-kit): Starting an AI agency means picking one offer, a price, a prospect list and a delivery routine. Learn each step, then run it with 41 Claude Code skills.
+- [SoloDesk: Freelance Client Pipeline and Printable Invoice Maker, No Monthly Fee](https://www.agentskillpacks.com/products/solodesk-crm): Keep leads, proposals, active projects, and printable PDF invoices in one offline HTML file with a 4-stage board and zero monthly CRM fees.
+- [Startup Launch Arsenal: Pitch Deck and Launch Claude Skills](https://www.agentskillpacks.com/products/startup-launch-arsenal): A seed pitch deck runs problem, solution, why now, market, model, traction, team and ask. Learn what each slide needs, then build yours faster.
+- [B2B Growth Machine: Claude Code Skills for B2B Outbound](https://www.agentskillpacks.com/products/b2b-growth-machine): Most cold emails fail before anyone reads them: spam folder, wrong list, weak ask. Learn the fixes step by step, then see a full B2B pipeline system.
+- [SlabFlip: Card Grading ROI, Trade Balancer and Flip Log for Card Shows](https://www.agentskillpacks.com/products/slabflip-card-roi): Check net profit for grade 8, 9, and 10 outcomes after fees, find your break-even gem rate, and balance card show trades with zero Wi-Fi.
+- [EdgeMath: Expected Value, Kelly Stake and Bankroll Drawdown Simulator](https://www.agentskillpacks.com/products/edgemath-kelly): Convert American or Decimal odds to implied probability, compute EV and Full/Half/Quarter Kelly stakes, and simulate 1,000 bankroll drawdown paths offline.
+- [Archery & Speaker Tuning Lab: arrow spine, paper tune, crossover math](https://www.agentskillpacks.com/products/archery-speaker-tuning-lab): Offline workshop calculators for recurve arrow spine, AMO FOC %, RH/LH paper tears, 2-way speaker crossover µF/mH math, and cabinet volume.
+- [RuleBindery: Rulebook Editor That Flags Broken Cross-References](https://www.agentskillpacks.com/products/rulebindery): Write board game rulebooks and technical manuals with [[Section]] links that flag broken references in red as you type, plus 2-column print PDF offline.
+- [StageView 3D: Preview Concert Seat Views and Ticket Value Before You Buy](https://www.agentskillpacks.com/products/stageview-seats): Estimate stage distance, viewing angle, and ticket value across stadium, arena, and theater sections offline and compare up to 3 seats before you buy.
+- [StitchFree Studio: Design Embroidery and Export DST, PES and EXP Files](https://www.agentskillpacks.com/products/stitchfree-studio): Design arched monograms, satin borders and tatami patches in your browser, simulate needle paths and export .DST, .PES or .EXP offline.
+- [WrapPreview 3D: See Tattoo and Mug Wraps in 3D Before You Commit](https://www.agentskillpacks.com/products/wrappreview-3d): Check curved seams, mug handle clearance and forearm sleeve flow before stenciling or printing, plus how WrapPreview 3D exports a 4-angle approval sheet.
+- [PrintProfit 3D: G-Code Layer Viewer and Print Pricing Calculator for Makers](https://www.agentskillpacks.com/products/printprofit-3d): Inspect local G-code layers and calculate true 3D print hard cost, retail price, and net profit per unit across 8 cost inputs and 3 fee presets offline.
+- [Kanji & Herb Atlas with Spaced Repetition: offline flashcard studio](https://www.agentskillpacks.com/products/kanji-herb-srs-atlas): Study 30 component-grouped kanji and 30 culinary and traditional herb monographs with an offline SM-2 spaced repetition flashcard studio.
+- [SysEx Patch Librarian: capture, back up and resend your synth sounds](https://www.agentskillpacks.com/products/synth-patch-librarian): Capture, check, and resend hardware synth SysEx dumps using Web MIDI in Chrome or Edge without broken legacy editors.
+- [Fretboard & Piano Practice Studio: scales, ramp metronome, ear training](https://www.agentskillpacks.com/products/fretboard-piano-studio): See 8 scales across a synced 6-string fretboard (4 tunings) and 2-octave piano, build speed with a tempo-ramp metronome, and drill 9 intervals offline.
+- [ChordForge Web: Build Chord Progressions and Export MIDI, Offline](https://www.agentskillpacks.com/products/chordforge-web): Break out of basic triads using 7ths, inversions and modes, then export a Format 0 .mid file straight into your DAW using one offline browser workbench.
+- [LocalVoice: Offline Podcast and Voiceover Audio Cleanup in Your Browser](https://www.agentskillpacks.com/products/localvoice-master): Cut rumble, quiet room hiss, normalize voice audio toward -16 LUFS, compare A/B waveforms, and export 16-bit WAV offline with zero uploads.
+- [SongStarter Studio: Song Arrangement Planner with MIDI Marker Export](https://www.agentskillpacks.com/products/songstarter-studio): Plan full track sections from 10 genre blueprints, toggle 5 elements per section, and export Standard MIDI marker files for your DAW offline.
+- [ProofBox Local: Offline Photo Culling and Client Proofing for Photographers](https://www.agentskillpacks.com/products/proofbox-local): Cull shoot photos locally with picks, stars, and retouch notes, copy editor filename filters, and export one standalone HTML client gallery.
+- [ShotCraft: AI Video Storyboard and Consistent Shot Prompt Compiler](https://www.agentskillpacks.com/products/shotcraft-storyboard): Lock your lens, lighting, and character tokens once, plan shot-by-shot runtime pacing, and compile consistent AI video prompts in one offline HTML file.
+- [TrueRedact Studio: Redact Documents for Real, Offline, With No Uploads](https://www.agentskillpacks.com/products/trueredact-studio): Why black boxes in normal PDF viewers still leak selectable text, how to flatten and strip metadata by hand, and how TrueRedact Studio does it offline.
+- [FootageLUT Inspector: Sort Log and Rec.709 Camera Clips Offline](https://www.agentskillpacks.com/products/footage-log-inspector): Identify log vs Rec.709 camera clips from metadata before grading, and sort mixed card dumps into folders offline with zero uploads.
+- [ZeroSub Doc Scanner: Offline Photo to PDF Scanner With No Subscription](https://www.agentskillpacks.com/products/zerosub-doc-scanner): Straighten tilted phone photos of receipts, leases and whiteboards with 4-corner crop and export clean multi-page PDFs offline with no watermarks.
+- [Structured Data Pro Pack: JSON-LD Schema Templates](https://www.agentskillpacks.com/products/structured-data-pro-pack): Schema markup tells search engines what a page is. Learn to write JSON-LD by hand, test it with free tools, then start from ready templates.
+- [AI SEO Agency OS: Land Your First AI-Visibility Audit Client in 7 Days](https://www.agentskillpacks.com/products/ai-seo-agency-os): Set a price for your first AI SEO audit from your hours and real market ranges, then land the first client with a fixed plan, scripts and delivery steps.
+- [On-Page SEO Audit Cockpit: score a page and print a client report offline](https://www.agentskillpacks.com/products/onpage-seo-audit-cockpit): Check title tags, headings, keyword density, alt tags, and JSON-LD on any single page HTML and print a clean client PDF offline.
+- [AI SEO Command Suite](https://www.agentskillpacks.com/products/ai-seo-command-suite): A full SEO audit by hand means ten checks across several tools. Learn each step, then run the same audit from Claude Code with 34 ready-made skills.
+- [AI Search Visibility Toolkit: GEO Audit for Claude Code](https://www.agentskillpacks.com/products/ai-search-visibility-toolkit): Your site ranks on Google but ChatGPT never names it. Learn the checks that find the cause, then run them as one GEO audit in Claude Code.
+- [Visa Document Translator: AI Translation for Visa Documents](https://www.agentskillpacks.com/products/visa-document-translator): Learn which visa documents need a certified translation, how to read and prepare the rest yourself, and what an AI draft can and cannot do.
+- [Smart TV Privacy Kit: Cut Home Screen Ads, Tracking and Autoplay on Google TV, Fire TV, Samsung, LG and Roku](https://www.agentskillpacks.com/products/smart-tv-privacy-kit): Turn off ACR tracking, autoplay and ad personalization on Samsung, LG, Roku, Vizio, Google TV and Fire TV, and see which ads no setting removes.
+- [Private AI Office: Run AI on Client Files Without the Cloud. Setup Kit for Small Law Firms](https://www.agentskillpacks.com/products/private-ai-office): Run an AI assistant on your own Windows or Mac computer so client documents stay on your disk. Hardware, privacy settings, an offline test and the limits.
+- [Idea to App OS: Your Software, Built by AI, Directed by You. No Coding.](https://www.agentskillpacks.com/products/idea-to-app-os): Your AI-built app looks right but login, data, payments or deploy will not work. Learn how to fix each one in order, step by step, without writing code.
+- [Humanizer Pro: Free Claude Code Skill to Humanize AI Text](https://www.agentskillpacks.com/products/humanizer-pro): AI drafts sound flat because of a few habits you can spot and fix. Learn the edit by hand, then run the same passes in Claude Code with Humanizer Pro.
+- [Podcast to Empire Kit: Repurpose Podcast Episodes with AI](https://www.agentskillpacks.com/products/podcast-to-empire-kit): One episode holds a week of posts. Learn to repurpose podcast content by hand, from transcript to guest promo, then run it in Claude Code with five skills.
+- [AI Content Blueprint: SEO Articles That Get Cited by AI](https://www.agentskillpacks.com/products/ai-content-blueprint): AI tools quote short, clear passages, not long stories. Learn to structure a blog post AI can cite, then write every post inside a 14-section framework.
+- [AI Content Empire Builder: Repurpose Content with Claude Code](https://www.agentskillpacks.com/products/ai-content-empire-builder): One blog post holds a week of social posts. Learn to split it by hand for each platform, then run the same steps in Claude Code with eight skills.
+- [Indie Game Studio Kit: 27 Claude Code Agents for Game Dev](https://www.agentskillpacks.com/products/indie-game-studio-kit): Solo game devs have no writer, no QA and no composer. Learn how to set up AI agents for each role by hand, then get 27 ready agents for Claude Code.
+- [DiskMap Local: See What Fills Your Drive, No Install Needed](https://www.agentskillpacks.com/products/diskmap-local): Find the biggest folders, top 20 largest files, and potential duplicates on your drive offline in your browser with zero installer and zero deletions.
+- [TelemetryLab: Offline CSV Log Plotter for ECU, FPV Drone and 3D Printer Logs](https://www.agentskillpacks.com/products/telemetrylab-csv): Find knock retard, lean AFR under boost, battery sag, and hotend spikes in CSV telemetry logs offline without fighting spreadsheet charts.
+- [CodeForge: Claude Code skills that stop AI from breaking working code](https://www.agentskillpacks.com/products/codeforge): Your AI coding assistant fixes one bug and breaks two. Learn the workflow that stops it: plan first, small steps, tests first, worktrees and review.
+- [ShortFactory AI: Automated YouTube Shorts Pipeline](https://www.agentskillpacks.com/products/shortfactory-ai): One Short can eat an evening. Learn each step of making one by hand, the YouTube rules that apply, then run the same steps as a Python pipeline.
+- [AutoEarnAI: 4 Python Automation Tools With Local AI](https://www.agentskillpacks.com/products/autoearnaai): Cloud AI tools bill you every month. Learn how to run AI jobs on your own computer with Ollama, step by step, then see four ready-made local tools.
+- [MarketFlow AI: 11 Python Marketing Automations](https://www.agentskillpacks.com/products/marketflow-ai): Your CRM knows the deals, your analytics knows the pages, and nothing joins them. Learn content attribution by hand, then with ready Python scripts.
+- [iOS 26 Liquid Glass UI Kit: SwiftUI, UIKit and CSS Skills](https://www.agentskillpacks.com/products/ios-liquid-glass-ui-kit): Liquid Glass UI Kit: 5 Claude Code skills with SwiftUI, UIKit and CSS glass patterns for iOS 26. Learn to adopt Liquid Glass by hand first, then faster.
+
+## Free tools
+
+- [AI Crawler Checker](https://www.agentskillpacks.com/ai-crawler-checker)
+- [AI Writing Checker](https://www.agentskillpacks.com/ai-writing-checker)
+- [Digital Product Platform Fees 2026: 17 Fee Setups Calculated From Published Pricing](https://www.agentskillpacks.com/platform-fee-research)
+- [Digital Product Pricing Calculator](https://www.agentskillpacks.com/digital-product-pricing-calculator)
+- [Etsy Fee Calculator for Digital Downloads](https://www.agentskillpacks.com/etsy-fee-calculator)
+- [Gumroad Fee Calculator](https://www.agentskillpacks.com/gumroad-fee-calculator)
+- [Ko-fi Fee Calculator](https://www.agentskillpacks.com/ko-fi-fee-calculator)
+- [Lemon Squeezy Fee Calculator](https://www.agentskillpacks.com/lemon-squeezy-fee-calculator)
+- [llms.txt Generator](https://www.agentskillpacks.com/llms-txt-generator)
+- [Payhip Fee Calculator](https://www.agentskillpacks.com/payhip-fee-calculator)
+- [PayPal Fee Calculator](https://www.agentskillpacks.com/paypal-fee-calculator)
+- [Platform Fee Comparison](https://www.agentskillpacks.com/platform-fee-comparison)
+- [Refund Policy Generator for Digital Products](https://www.agentskillpacks.com/refund-policy-generator)
+- [Stripe Fee Calculator](https://www.agentskillpacks.com/stripe-fee-calculator)
+
+## Books
+
+- [AI Won’t Run Your Business. You Will.](https://www.agentskillpacks.com/books/ai-wont-run-your-business)
+- [Calm the Body First](https://www.agentskillpacks.com/books/calm-the-body-first)
+- [Classic Chair Tai Chi for Seniors](https://www.agentskillpacks.com/books/classic-chair-tai-chi-for-seniors)
+- [Claude Code for Non-Programmers](https://www.agentskillpacks.com/books/claude-code-for-non-programmers)
+- [Done Deciding](https://www.agentskillpacks.com/books/done-deciding)
+- [Found by AI](https://www.agentskillpacks.com/books/found-by-ai)
+- [Mental Models That Actually Work](https://www.agentskillpacks.com/books/mental-models-that-actually-work)
+- [Out of the Restart Loop](https://www.agentskillpacks.com/books/out-of-the-restart-loop)
+- [Stop Rereading](https://www.agentskillpacks.com/books/stop-rereading)
+- [The 18 Manual](https://www.agentskillpacks.com/books/the-18-manual)
+- [The 20-Minute Couples Workbook](https://www.agentskillpacks.com/books/the-20-minute-couples-workbook)
+- [The Genius Lab](https://www.agentskillpacks.com/books/the-genius-lab)
+- [The Leverage Stack](https://www.agentskillpacks.com/books/the-leverage-stack)
+- [The Lost Kitchen Skills, Checked](https://www.agentskillpacks.com/books/the-lost-kitchen-skills-checked)
+- [The Manipulator's Phrasebook](https://www.agentskillpacks.com/books/the-manipulators-phrasebook)
+- [The One-Person Million](https://www.agentskillpacks.com/books/the-one-person-million)
+- [The Practice Lab](https://www.agentskillpacks.com/books/the-practice-lab)
+- [The Unfair Solopreneur](https://www.agentskillpacks.com/books/the-unfair-solopreneur)
+- [The Year You Arrived: 1957](https://www.agentskillpacks.com/books/the-year-you-arrived-1957)
+- [The Year You Retire](https://www.agentskillpacks.com/books/the-year-you-retire)
+- [The Year You Turn 65](https://www.agentskillpacks.com/books/the-year-you-turn-65)
+- [What Do I Say If...?](https://www.agentskillpacks.com/books/what-do-i-say-if)
+
+## Optional
+
+- [Full site llms.txt](https://www.agentskillpacks.com/llms.txt)
+- [Site sitemap](https://www.agentskillpacks.com/sitemap.xml)
