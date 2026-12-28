@@ -1,9 +1,34 @@
 # Agent Skill Packs: Claude Code skill packs, templates and toolkits
 
-Official index of [agentskillpacks.com](https://www.agentskillpacks.com), an independent shop run by [İsmail Günaydın](https://www.ismailgunaydin.com/) from Istanbul: 67 digital products (Claude Code skill packs, templates and toolkits), free seller tools, books, guides and blog posts. One-time payment, instant download.
+Official index of [agentskillpacks.com](https://www.agentskillpacks.com), an independent shop run by [İsmail Günaydın](https://www.ismailgunaydin.com/) from Istanbul: 97 digital products (Claude Code skill packs, templates and toolkits), free seller tools, books, guides and blog posts. One-time payment, instant download.
 
 Live page: https://ismailgunaydn.github.io/agentskillpacks/
 
+
+## Business & Growth
+
+- **Conversion Rate Domination Suite: CRO Audit Claude Skills**: [Product page](https://www.agentskillpacks.com/products/conversion-rate-domination) · [Gumroad](https://modernwebseo.gumroad.com/l/conversion-rate-domination) · [Polar](https://buy.polar.sh/polar_cl_gAr9hwQbKaPuZuhFWRqPWh8HQ0IukV5zrXtHY3zrZEh)
+- **ExitPath: Subscription Cost Calculator and Cancel Plan for Software You Rent**: [Product page](https://www.agentskillpacks.com/products/exitpath-saas-detox) · [Gumroad](https://modernwebseo.gumroad.com/l/exitpath-saas-detox) · [Polar](https://buy.polar.sh/polar_cl_hQqxdrnkSLcREmcnCX8fC50PKTYTC2pFMeHmp4WknmF)
+- **Weekly KPI Report Builder: 1-page scorecard for clinics and agencies**: [Product page](https://www.agentskillpacks.com/products/weekly-kpi-report) · [Gumroad](https://modernwebseo.gumroad.com/l/weekly-kpi-report) · [Polar](https://buy.polar.sh/polar_cl_ZLJUCyorZYYiF2W0D0Bqkm0suWnJpsDv56Bup1D2tet)
+- **HostDirect Guidebook: Guest Welcome Guide Builder for Short-Term Rental Hosts**: [Product page](https://www.agentskillpacks.com/products/host-guidebook-builder) · [Gumroad](https://modernwebseo.gumroad.com/l/host-guidebook-builder)
+- **CosmeticComply EU/UK: Offline PIF, INCI Label and Allergen Workbench**: [Product page](https://www.agentskillpacks.com/products/cosmeticcomply-eu-uk) · [Gumroad](https://modernwebseo.gumroad.com/l/cosmeticcomply-eu-uk)
+- **AI CFO Toolkit: Claude Code Finance Skills for Founders**: [Product page](https://www.agentskillpacks.com/products/ai-cfo-toolkit) · [Gumroad](https://modernwebseo.gumroad.com/l/ai-cfo-toolkit)
+- **TaxVault Ledger: Offline Crypto Gains and Freelance Tax Reserve Tracker**: [Product page](https://www.agentskillpacks.com/products/taxvault-ledger) · [Gumroad](https://modernwebseo.gumroad.com/l/taxvault-ledger)
+- **Boring Business AI Agency OS: Win Your First Local Client**: [Product page](https://www.agentskillpacks.com/products/boring-business-ai-agency) · [Gumroad](https://modernwebseo.gumroad.com/l/boring-business-ai-agency) · [Polar](https://buy.polar.sh/polar_cl_lKf9GzrHVJt9WUysZUyA3abLormBR66hgOApV39G2ho)
+- **Weird Little Business: Plan an Odd Side Business in 30 Days**: [Product page](https://www.agentskillpacks.com/products/weird-little-business) · [Gumroad](https://modernwebseo.gumroad.com/l/weird-little-business) · [Polar](https://buy.polar.sh/polar_cl_IAY5oHJaQ2PhKf511ywfmvvpWXaoucdNjSc4e3NjpYF)
+- **Stupid Money: A Business Game With Real Money Lessons**: [Product page](https://www.agentskillpacks.com/products/stupid-money) · [Gumroad](https://modernwebseo.gumroad.com/l/stupid-money) · [Polar](https://buy.polar.sh/polar_cl_sYQOGS4tFIaZvJpvhabsdpRaEUpE5THgpIQ7B3FbUA6)
+- **Dealbreaker: Practice Negotiating Before the Real Talk**: [Product page](https://www.agentskillpacks.com/products/dealbreaker-negotiation) · [Gumroad](https://modernwebseo.gumroad.com/l/dealbreaker-negotiation) · [Polar](https://buy.polar.sh/polar_cl_WY2yw7kWgYfuoSIKNFzjvF5zhk6uKFUGMyfyP2VTYpa)
+- **House Cleaner Desk: Quotes, Schedule and Client Notes**: [Product page](https://www.agentskillpacks.com/products/house-cleaner-desk) · [Gumroad](https://modernwebseo.gumroad.com/l/house-cleaner-desk) · [Polar](https://buy.polar.sh/polar_cl_pOpyjtNTwdlhaIpPQMTPabekJX7V9iUKIx2OD48yswg)
+- **Lawn Care Desk: Mowing Quotes, Route Notes and Income**: [Product page](https://www.agentskillpacks.com/products/lawn-care-desk) · [Gumroad](https://modernwebseo.gumroad.com/l/lawn-care-desk) · [Polar](https://buy.polar.sh/polar_cl_YveVFLCa6SSPEHccrOryZ2Dy9OWF1YdpEaHNf41G2AY)
+- **Dog Groomer Desk: Prices, Bookings and Client Notes**: [Product page](https://www.agentskillpacks.com/products/dog-groomer-desk) · [Gumroad](https://modernwebseo.gumroad.com/l/dog-groomer-desk) · [Polar](https://buy.polar.sh/polar_cl_7FNt5o7bdD5EpahuF6X7FSiA3EHsp1a5dmKQ82yaWAU)
+- **Mobile Detailer Desk: Quote, Book and Track Every Car**: [Product page](https://www.agentskillpacks.com/products/car-detailer-desk) · [Gumroad](https://modernwebseo.gumroad.com/l/car-detailer-desk) · [Polar](https://buy.polar.sh/polar_cl_byVaf8WZ5qrKymqVUtLo0BN0lKocKDAGn8pIj1wJpPa)
+- **BeautyPro Studio: Pricing, Earnings and Client Formula Log for Solo Pros**: [Product page](https://www.agentskillpacks.com/products/beautypro-studio) · [Gumroad](https://modernwebseo.gumroad.com/l/beautypro-studio) · [Polar](https://buy.polar.sh/polar_cl_bBbJrLVbdxK60J9jJjJyJTuFuXfkP7GhcjPQQ2sNzmd)
+- **Trade Desk Bundle: 4 Business Desks for Hands-On Work**: [Product page](https://www.agentskillpacks.com/products/trade-desk-bundle) · [Gumroad](https://modernwebseo.gumroad.com/l/trade-desk-bundle) · [Polar](https://buy.polar.sh/polar_cl_G0GigHDM3Me9QcQzXEYoMOdLEjIhqbquJe7vE20sT4B)
+- **AI Agency Launch Kit: Start an AI SEO Agency with Claude**: [Product page](https://www.agentskillpacks.com/products/ai-agency-launch-kit) · [Gumroad](https://modernwebseo.gumroad.com/l/ai-agency-launch-kit) · [Polar](https://buy.polar.sh/polar_cl_QrAzxnYhVWPWxc2BhcgY32Vfl1IlnPOAnSYBk3wxHFB)
+- **SoloDesk: Freelance Client Pipeline and Printable Invoice Maker, No Monthly Fee**: [Product page](https://www.agentskillpacks.com/products/solodesk-crm) · [Gumroad](https://modernwebseo.gumroad.com/l/solodesk-crm) · [Polar](https://buy.polar.sh/polar_cl_iR8KA5VCXbBSLbJGsO6BFBaTgYMyqa5mbWNSm1BP6uE)
+- **Kill Your Bad Idea OS: Test a Startup Idea in 48 Hours**: [Product page](https://www.agentskillpacks.com/products/kill-your-bad-idea) · [Gumroad](https://modernwebseo.gumroad.com/l/kill-your-bad-idea) · [Polar](https://buy.polar.sh/polar_cl_nGOi0oDJ66JEXZC7dmcHaScBj76s1KB51NrRD3WALxy)
+- **Startup Launch Arsenal: Pitch Deck and Launch Claude Skills**: [Product page](https://www.agentskillpacks.com/products/startup-launch-arsenal) · [Gumroad](https://modernwebseo.gumroad.com/l/startup-launch-arsenal) · [Polar](https://buy.polar.sh/polar_cl_GAvtQDT4MwP4LlENXN60DdSCqFeG6T737KGLi4U2CaF)
+- **B2B Growth Machine: Claude Code Skills for B2B Outbound**: [Product page](https://www.agentskillpacks.com/products/b2b-growth-machine) · [Gumroad](https://modernwebseo.gumroad.com/l/b2b-growth-machine)
 
 ## Home & Personal
 
@@ -16,27 +41,13 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - **Kids Coloring & Card Studio: offline coloring and printable cards, no ads**: [Product page](https://www.agentskillpacks.com/products/kids-coloring-card-studio) · [Gumroad](https://modernwebseo.gumroad.com/l/kids-coloring-card-studio) · [Polar](https://buy.polar.sh/polar_cl_wZEujOJO1yp5epckyT06yUkSR0SdQ1itbmg2U4LD4qW)
 - **CareLog Offline: Private Child Therapy & Senior Health Log for Caregivers**: [Product page](https://www.agentskillpacks.com/products/carelog-offline) · [Gumroad](https://modernwebseo.gumroad.com/l/carelog-offline)
 - **Travel Itinerary OS: offline trip plan, packing list and group bill splitter**: [Product page](https://www.agentskillpacks.com/products/travel-itinerary-os) · [Gumroad](https://modernwebseo.gumroad.com/l/travel-itinerary-os) · [Polar](https://buy.polar.sh/polar_cl_4I2W1k3uAgjzms6O304pphXQhv3yx62maNZxO3DdIFk)
+- **Department of Absolute Nonsense: Funny Personalized Gift**: [Product page](https://www.agentskillpacks.com/products/department-of-nonsense) · [Gumroad](https://modernwebseo.gumroad.com/l/department-of-nonsense) · [Polar](https://buy.polar.sh/polar_cl_ZlVzchMwV3NwByt88h4DBqGgEibnxgVxhOtGO22jqgF)
 - **NotchTone Lab: Match Your Ringing Pitch and Make Notched Noise WAV Files**: [Product page](https://www.agentskillpacks.com/products/notchtone-lab) · [Gumroad](https://modernwebseo.gumroad.com/l/notchtone-lab)
 - **PrivacyPurge: Data Broker Opt-Out Tracker and Deletion Request Letter Generator**: [Product page](https://www.agentskillpacks.com/products/privacy-purge) · [Gumroad](https://modernwebseo.gumroad.com/l/privacy-purge) · [Polar](https://buy.polar.sh/polar_cl_XsCfdMmaAaZ2SCOtudM7vhbq13BxuEbfFnMoT0FBCFn)
 - **SparkDeck: 160-Card Date Night and Conversation Deck for Couples**: [Product page](https://www.agentskillpacks.com/products/sparkdeck-couples) · [Gumroad](https://modernwebseo.gumroad.com/l/sparkdeck-couples)
 - **Family TV Party Box: 4 Offline Big-Screen Party Games for Game Night**: [Product page](https://www.agentskillpacks.com/products/family-tv-party-box) · [Gumroad](https://modernwebseo.gumroad.com/l/family-tv-party-box) · [Polar](https://buy.polar.sh/polar_cl_IUvqS88WdLJwoLhdKzDVDD5SYYBmmo0zhIwML34N1RF)
 - **BoundaryCraft Studio: Workplace Boundary Scripts for Hard Conversations**: [Product page](https://www.agentskillpacks.com/products/boundarycraft-studio) · [Gumroad](https://modernwebseo.gumroad.com/l/boundarycraft-studio) · [Polar](https://buy.polar.sh/polar_cl_hLoEoNfdka5pa4u2BLyV3JE3q63RXovrpboM70RL1Wu)
 - **FlockCare Poultry Studio: coop sizing, symptom checks and egg costs**: [Product page](https://www.agentskillpacks.com/products/flockcare-poultry-studio) · [Gumroad](https://modernwebseo.gumroad.com/l/flockcare-poultry-studio)
-
-## Business & Growth
-
-- **Conversion Rate Domination Suite: CRO Audit Claude Skills**: [Product page](https://www.agentskillpacks.com/products/conversion-rate-domination) · [Gumroad](https://modernwebseo.gumroad.com/l/conversion-rate-domination) · [Polar](https://buy.polar.sh/polar_cl_gAr9hwQbKaPuZuhFWRqPWh8HQ0IukV5zrXtHY3zrZEh)
-- **ExitPath: Subscription Cost Calculator and Cancel Plan for Software You Rent**: [Product page](https://www.agentskillpacks.com/products/exitpath-saas-detox) · [Gumroad](https://modernwebseo.gumroad.com/l/exitpath-saas-detox) · [Polar](https://buy.polar.sh/polar_cl_hQqxdrnkSLcREmcnCX8fC50PKTYTC2pFMeHmp4WknmF)
-- **Weekly KPI Report Builder: 1-page scorecard for clinics and agencies**: [Product page](https://www.agentskillpacks.com/products/weekly-kpi-report) · [Gumroad](https://modernwebseo.gumroad.com/l/weekly-kpi-report) · [Polar](https://buy.polar.sh/polar_cl_ZLJUCyorZYYiF2W0D0Bqkm0suWnJpsDv56Bup1D2tet)
-- **HostDirect Guidebook: Guest Welcome Guide Builder for Short-Term Rental Hosts**: [Product page](https://www.agentskillpacks.com/products/host-guidebook-builder) · [Gumroad](https://modernwebseo.gumroad.com/l/host-guidebook-builder)
-- **CosmeticComply EU/UK: Offline PIF, INCI Label and Allergen Workbench**: [Product page](https://www.agentskillpacks.com/products/cosmeticcomply-eu-uk) · [Gumroad](https://modernwebseo.gumroad.com/l/cosmeticcomply-eu-uk)
-- **AI CFO Toolkit: Claude Code Finance Skills for Founders**: [Product page](https://www.agentskillpacks.com/products/ai-cfo-toolkit) · [Gumroad](https://modernwebseo.gumroad.com/l/ai-cfo-toolkit)
-- **TaxVault Ledger: Offline Crypto Gains and Freelance Tax Reserve Tracker**: [Product page](https://www.agentskillpacks.com/products/taxvault-ledger) · [Gumroad](https://modernwebseo.gumroad.com/l/taxvault-ledger)
-- **BeautyPro Studio: Pricing, Earnings and Client Formula Log for Solo Pros**: [Product page](https://www.agentskillpacks.com/products/beautypro-studio) · [Gumroad](https://modernwebseo.gumroad.com/l/beautypro-studio) · [Polar](https://buy.polar.sh/polar_cl_bBbJrLVbdxK60J9jJjJyJTuFuXfkP7GhcjPQQ2sNzmd)
-- **AI Agency Launch Kit: Start an AI SEO Agency with Claude**: [Product page](https://www.agentskillpacks.com/products/ai-agency-launch-kit) · [Gumroad](https://modernwebseo.gumroad.com/l/ai-agency-launch-kit) · [Polar](https://buy.polar.sh/polar_cl_QrAzxnYhVWPWxc2BhcgY32Vfl1IlnPOAnSYBk3wxHFB)
-- **SoloDesk: Freelance Client Pipeline and Printable Invoice Maker, No Monthly Fee**: [Product page](https://www.agentskillpacks.com/products/solodesk-crm) · [Gumroad](https://modernwebseo.gumroad.com/l/solodesk-crm) · [Polar](https://buy.polar.sh/polar_cl_iR8KA5VCXbBSLbJGsO6BFBaTgYMyqa5mbWNSm1BP6uE)
-- **Startup Launch Arsenal: Pitch Deck and Launch Claude Skills**: [Product page](https://www.agentskillpacks.com/products/startup-launch-arsenal) · [Gumroad](https://modernwebseo.gumroad.com/l/startup-launch-arsenal) · [Polar](https://buy.polar.sh/polar_cl_GAvtQDT4MwP4LlENXN60DdSCqFeG6T737KGLi4U2CaF)
-- **B2B Growth Machine: Claude Code Skills for B2B Outbound**: [Product page](https://www.agentskillpacks.com/products/b2b-growth-machine) · [Gumroad](https://modernwebseo.gumroad.com/l/b2b-growth-machine)
 
 ## Craft & Hobbies
 
@@ -49,6 +60,23 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - **WrapPreview 3D: See Tattoo and Mug Wraps in 3D Before You Commit**: [Product page](https://www.agentskillpacks.com/products/wrappreview-3d) · [Gumroad](https://modernwebseo.gumroad.com/l/wrappreview-3d) · [Polar](https://buy.polar.sh/polar_cl_eaTHXaEjmzZkr5UIJNnZUPsox4x3V57NquAO24RDcUl)
 - **PrintProfit 3D: G-Code Layer Viewer and Print Pricing Calculator for Makers**: [Product page](https://www.agentskillpacks.com/products/printprofit-3d) · [Gumroad](https://modernwebseo.gumroad.com/l/printprofit-3d) · [Polar](https://buy.polar.sh/polar_cl_GaKEn1hevhF48AjvnNDgnz6RjyCJVtsHmC4x63wb7rb)
 - **Kanji & Herb Atlas with Spaced Repetition: offline flashcard studio**: [Product page](https://www.agentskillpacks.com/products/kanji-herb-srs-atlas) · [Gumroad](https://modernwebseo.gumroad.com/l/kanji-herb-srs-atlas)
+
+## Developer Tools
+
+- **Vibe-Code Security Audit OS: Check Your AI-Built App First**: [Product page](https://www.agentskillpacks.com/products/vibe-code-security-audit) · [Gumroad](https://modernwebseo.gumroad.com/l/vibe-code-security-audit) · [Polar](https://buy.polar.sh/polar_cl_Nv9mGwlISECh4bu1ToqVKCnPbBlmJ9e7nkYmv2TuiGR)
+- **Indie Game Studio Kit: 27 Claude Code Agents for Game Dev**: [Product page](https://www.agentskillpacks.com/products/indie-game-studio-kit) · [Gumroad](https://modernwebseo.gumroad.com/l/indie-game-studio-kit) · [Polar](https://buy.polar.sh/polar_cl_IRD4brblPPjLEy1NIYymVaBACSVJvyoJz3ibf4VhtFc)
+- **DiskMap Local: See What Fills Your Drive, No Install Needed**: [Product page](https://www.agentskillpacks.com/products/diskmap-local) · [Gumroad](https://modernwebseo.gumroad.com/l/diskmap-local) · [Polar](https://buy.polar.sh/polar_cl_bVYkulG51RXwKg8ESd14kxz9Sa47HXiAQQlGh4E1TzV)
+- **TelemetryLab: Offline CSV Log Plotter for ECU, FPV Drone and 3D Printer Logs**: [Product page](https://www.agentskillpacks.com/products/telemetrylab-csv) · [Gumroad](https://modernwebseo.gumroad.com/l/telemetrylab-csv) · [Polar](https://buy.polar.sh/polar_cl_CMSJTTs2ECcQ1LyXqwaScho1Mkets4xaZwKTG4dLrTv)
+- **Black Box: Stop Claude Code Before It Deletes Your Work**: [Product page](https://www.agentskillpacks.com/products/black-box-claude-code) · [Gumroad](https://modernwebseo.gumroad.com/l/black-box-claude-code) · [Polar](https://buy.polar.sh/polar_cl_3L967fALFlxwoKojZlkadKmxiYqVB4yubOLiR2W2xj0)
+- **CodeForge: Claude Code skills that stop AI from breaking working code**: [Product page](https://www.agentskillpacks.com/products/codeforge)
+
+## Content & Writing
+
+- **Viral Matrix & Micro-App Factory: Posts People Argue Over**: [Product page](https://www.agentskillpacks.com/products/viral-matrix-microapp-factory) · [Gumroad](https://modernwebseo.gumroad.com/l/viral-matrix-microapp-factory) · [Polar](https://buy.polar.sh/polar_cl_PyiTl9rfR8xEvUNfZVQeM9CWe8VeaWxm77kKT41WRqK)
+- **Humanizer Pro: Free Claude Code Skill to Humanize AI Text**: [Product page](https://www.agentskillpacks.com/products/humanizer-pro) · [Gumroad](https://modernwebseo.gumroad.com/l/humanizer-pro)
+- **Podcast to Empire Kit: Repurpose Podcast Episodes with AI**: [Product page](https://www.agentskillpacks.com/products/podcast-to-empire-kit) · [Gumroad](https://modernwebseo.gumroad.com/l/podcast-to-empire-kit) · [Polar](https://buy.polar.sh/polar_cl_UuprBTbuq1KUA0ncwzmQl0GxL1IQCeALl4jzw1UYdi5)
+- **AI Content Blueprint: SEO Articles That Get Cited by AI**: [Product page](https://www.agentskillpacks.com/products/ai-content-blueprint) · [Gumroad](https://modernwebseo.gumroad.com/l/ai-content-blueprint) · [Polar](https://buy.polar.sh/polar_cl_TK0aoCKQV2NrdJgL8Z1gmi99nNAhZrYvwmTki0eqCVk)
+- **AI Content Empire Builder: Repurpose Content with Claude Code**: [Product page](https://www.agentskillpacks.com/products/ai-content-empire-builder) · [Gumroad](https://modernwebseo.gumroad.com/l/ai-content-empire-builder) · [Polar](https://buy.polar.sh/polar_cl_kCDYnuHtEW2IyZ6iEvndcyO8NiDGS5ZV5fEFL3hceu2)
 
 ## Music & Audio
 
@@ -81,29 +109,34 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - **Private AI Office: Run AI on Client Files Without the Cloud. Setup Kit for Small Law Firms**: [Product page](https://www.agentskillpacks.com/products/private-ai-office) · [Gumroad](https://modernwebseo.gumroad.com/l/private-ai-office) · [Polar](https://buy.polar.sh/polar_cl_QBLxFoC7383I1VEzf7g7pfUq5dR3qOEHU6JJ52QtXZ4)
 - **Idea to App OS: Your Software, Built by AI, Directed by You. No Coding.**: [Product page](https://www.agentskillpacks.com/products/idea-to-app-os) · [Gumroad](https://modernwebseo.gumroad.com/l/idea-to-app-os) · [Polar](https://buy.polar.sh/polar_cl_S1J6Kf4K98Leep0sG990iOrfAicHDKyZjgptG4M0F0L)
 
-## Content & Writing
-
-- **Humanizer Pro: Free Claude Code Skill to Humanize AI Text**: [Product page](https://www.agentskillpacks.com/products/humanizer-pro) · [Gumroad](https://modernwebseo.gumroad.com/l/humanizer-pro)
-- **Podcast to Empire Kit: Repurpose Podcast Episodes with AI**: [Product page](https://www.agentskillpacks.com/products/podcast-to-empire-kit) · [Gumroad](https://modernwebseo.gumroad.com/l/podcast-to-empire-kit) · [Polar](https://buy.polar.sh/polar_cl_UuprBTbuq1KUA0ncwzmQl0GxL1IQCeALl4jzw1UYdi5)
-- **AI Content Blueprint: SEO Articles That Get Cited by AI**: [Product page](https://www.agentskillpacks.com/products/ai-content-blueprint) · [Gumroad](https://modernwebseo.gumroad.com/l/ai-content-blueprint) · [Polar](https://buy.polar.sh/polar_cl_TK0aoCKQV2NrdJgL8Z1gmi99nNAhZrYvwmTki0eqCVk)
-- **AI Content Empire Builder: Repurpose Content with Claude Code**: [Product page](https://www.agentskillpacks.com/products/ai-content-empire-builder) · [Gumroad](https://modernwebseo.gumroad.com/l/ai-content-empire-builder) · [Polar](https://buy.polar.sh/polar_cl_kCDYnuHtEW2IyZ6iEvndcyO8NiDGS5ZV5fEFL3hceu2)
-
-## Developer Tools
-
-- **Indie Game Studio Kit: 27 Claude Code Agents for Game Dev**: [Product page](https://www.agentskillpacks.com/products/indie-game-studio-kit) · [Gumroad](https://modernwebseo.gumroad.com/l/indie-game-studio-kit) · [Polar](https://buy.polar.sh/polar_cl_IRD4brblPPjLEy1NIYymVaBACSVJvyoJz3ibf4VhtFc)
-- **DiskMap Local: See What Fills Your Drive, No Install Needed**: [Product page](https://www.agentskillpacks.com/products/diskmap-local) · [Gumroad](https://modernwebseo.gumroad.com/l/diskmap-local) · [Polar](https://buy.polar.sh/polar_cl_bVYkulG51RXwKg8ESd14kxz9Sa47HXiAQQlGh4E1TzV)
-- **TelemetryLab: Offline CSV Log Plotter for ECU, FPV Drone and 3D Printer Logs**: [Product page](https://www.agentskillpacks.com/products/telemetrylab-csv) · [Gumroad](https://modernwebseo.gumroad.com/l/telemetrylab-csv) · [Polar](https://buy.polar.sh/polar_cl_CMSJTTs2ECcQ1LyXqwaScho1Mkets4xaZwKTG4dLrTv)
-- **CodeForge: Claude Code skills that stop AI from breaking working code**: [Product page](https://www.agentskillpacks.com/products/codeforge)
-
 ## Automation
 
 - **ShortFactory AI: Automated YouTube Shorts Pipeline**: [Product page](https://www.agentskillpacks.com/products/shortfactory-ai) · [Gumroad](https://modernwebseo.gumroad.com/l/ShortFactoryAi)
+- **One-Person Company OS: An AI Team That Learns From Mistakes**: [Product page](https://www.agentskillpacks.com/products/one-person-company-os) · [Gumroad](https://modernwebseo.gumroad.com/l/one-person-company-os) · [Polar](https://buy.polar.sh/polar_cl_JMxIbYJbGmH6HwI0H7sCghAioYjhIoY4W8sGR085a4o)
 - **AutoEarnAI: 4 Python Automation Tools With Local AI**: [Product page](https://www.agentskillpacks.com/products/autoearnaai) · [Gumroad](https://modernwebseo.gumroad.com/l/AutoEarnAi)
 - **MarketFlow AI: 11 Python Marketing Automations**: [Product page](https://www.agentskillpacks.com/products/marketflow-ai) · [Gumroad](https://modernwebseo.gumroad.com/l/MarketFlowAi)
 
 ## Design & UI
 
 - **iOS 26 Liquid Glass UI Kit: SwiftUI, UIKit and CSS Skills**: [Product page](https://www.agentskillpacks.com/products/ios-liquid-glass-ui-kit) · [Gumroad](https://modernwebseo.gumroad.com/l/ios-liquid-glass-ui-kit) · [Polar](https://buy.polar.sh/polar_cl_tsSyhME9RmIurq1pNwLcsxOfCfeUvho8m8v5R4b1deA)
+
+## More products
+
+- **B2B SEO Keyword Research: How to Find What Buyers Search Before a Demo**: [Product page](https://www.agentskillpacks.com/products/enterprise-seo-ai-playbook)
+- **How to Choose a Product to Sell Online Before You Pay for Stock**: [Product page](https://www.agentskillpacks.com/products/brand-building-cheat-sheet)
+- **Content Strategy System: 9-Step AI Content Plan**: [Product page](https://www.agentskillpacks.com/products/content-strategy-system) · [Gumroad](https://modernwebseo.gumroad.com/l/content-strategy-system)
+- **SEO Content, Rebuilt: A Practical SEO Content Guide**: [Product page](https://www.agentskillpacks.com/products/seo-content-rebuilt) · [Gumroad](https://modernwebseo.gumroad.com/l/seo-content-rebuilt)
+- **Self-Refine Prompt Pack: Make AI Critique Its Own Answers**: [Product page](https://www.agentskillpacks.com/products/self-refine-prompts) · [Gumroad](https://modernwebseo.gumroad.com/l/self-refine-prompts)
+- **Content Strategy Guide: Toolkit for Freelancers and Bloggers**: [Product page](https://www.agentskillpacks.com/products/content-strategy-toolkit) · [Gumroad](https://modernwebseo.gumroad.com/l/content-strategy-toolkit)
+- **Landing Page Generator: AI Copy and HTML Prompt**: [Product page](https://www.agentskillpacks.com/products/landing-page-generator) · [Gumroad](https://modernwebseo.gumroad.com/l/landing-page-generator)
+- **Text Analysis for SEO: Data-Driven Content Guide**: [Product page](https://www.agentskillpacks.com/products/seo-text-analysis-guide) · [Gumroad](https://modernwebseo.gumroad.com/l/seo-text-analysis-guide)
+- **AI Business Consultant: Strategy Prompt for Founders**: [Product page](https://www.agentskillpacks.com/products/ai-business-consultant) · [Gumroad](https://modernwebseo.gumroad.com/l/ai-business-consultant)
+- **Investigative Researcher: Deep Research AI Prompt**: [Product page](https://www.agentskillpacks.com/products/investigative-researcher) · [Gumroad](https://modernwebseo.gumroad.com/l/investigative-researcher)
+- **Content That Sells Itself: AI Content Writing Prompt**: [Product page](https://www.agentskillpacks.com/products/content-that-sells) · [Gumroad](https://modernwebseo.gumroad.com/l/content-that-sells)
+- **Product Differentiator: AI Prompt for Product Positioning**: [Product page](https://www.agentskillpacks.com/products/product-differentiator) · [Gumroad](https://modernwebseo.gumroad.com/l/product-differentiator)
+- **How to Write a Press Release That a Busy Editor Can Use**: [Product page](https://www.agentskillpacks.com/products/press-release-wizard)
+- **Conversion Alchemist: 12-Phase Landing Page Copy Prompt**: [Product page](https://www.agentskillpacks.com/products/conversion-alchemist) · [Gumroad](https://modernwebseo.gumroad.com/l/conversion-alchemist)
+- **Content Creator Bundle: Writing and SEO Templates**: [Product page](https://www.agentskillpacks.com/products/content-creator-templates) · [Gumroad](https://modernwebseo.gumroad.com/l/content-creator-templates)
 
 ## Free seller tools
 
@@ -130,14 +163,20 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - [Claude Code for Non-Programmers](https://www.agentskillpacks.com/books/claude-code-for-non-programmers)
 - [Done Deciding](https://www.agentskillpacks.com/books/done-deciding)
 - [Found by AI](https://www.agentskillpacks.com/books/found-by-ai)
+- [Four Gospels, Twelve Questions](https://www.agentskillpacks.com/books/four-gospels-twelve-questions)
+- [How the Feed Decides](https://www.agentskillpacks.com/books/how-the-feed-decides)
 - [Mental Models That Actually Work](https://www.agentskillpacks.com/books/mental-models-that-actually-work)
+- [Mind Hacks That Survived](https://www.agentskillpacks.com/books/mind-hacks-that-survived)
 - [Out of the Restart Loop](https://www.agentskillpacks.com/books/out-of-the-restart-loop)
+- [Permissionless](https://www.agentskillpacks.com/books/permissionless)
 - [Stop Rereading](https://www.agentskillpacks.com/books/stop-rereading)
 - [The 18 Manual](https://www.agentskillpacks.com/books/the-18-manual)
 - [The 20-Minute Couples Workbook](https://www.agentskillpacks.com/books/the-20-minute-couples-workbook)
 - [The Genius Lab](https://www.agentskillpacks.com/books/the-genius-lab)
+- [The Hidden Game](https://www.agentskillpacks.com/books/the-hidden-game)
 - [The Leverage Stack](https://www.agentskillpacks.com/books/the-leverage-stack)
 - [The Lost Kitchen Skills, Checked](https://www.agentskillpacks.com/books/the-lost-kitchen-skills-checked)
+- [The Luck Code](https://www.agentskillpacks.com/books/the-luck-code)
 - [The Manipulator's Phrasebook](https://www.agentskillpacks.com/books/the-manipulators-phrasebook)
 - [The One-Person Million](https://www.agentskillpacks.com/books/the-one-person-million)
 - [The Practice Lab](https://www.agentskillpacks.com/books/the-practice-lab)
@@ -178,12 +217,17 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - [A client said your quote is too low. How do you raise your price on the next one?](https://www.agentskillpacks.com/guides/client-said-my-quote-is-too-low)
 - [A client uses urgency and guilt to get free work. Here are the rules and the words.](https://www.agentskillpacks.com/guides/client-uses-urgency-and-guilt-for-free-work)
 - [A coworker keeps taking credit for my work. Is it petty to say something?](https://www.agentskillpacks.com/guides/coworker-taking-credit-for-my-work)
+- [A gift for a Bible study leader who prepares it all in their own time](https://www.agentskillpacks.com/guides/gift-for-a-bible-study-leader)
+- [A gift for a new content creator or a friend who just opened a small shop](https://www.agentskillpacks.com/guides/gift-for-a-new-content-creator)
 - [A gift for a procrastinator that helps them start, not one more planner](https://www.agentskillpacks.com/guides/gift-for-a-procrastinator)
 - [A gift for an adult going back to school or studying for a big exam](https://www.agentskillpacks.com/guides/gift-for-an-adult-going-back-to-school)
 - [A gift for an adult learning an instrument or a new skill, beyond one more gadget](https://www.agentskillpacks.com/guides/gift-for-an-adult-learning-an-instrument)
 - [A gift for an older parent who wants to stay active, without a gym or a screen](https://www.agentskillpacks.com/guides/gift-for-older-parent-who-wants-to-stay-active)
 - [A gift for an overthinker that helps, without telling them to just relax](https://www.agentskillpacks.com/guides/gift-for-an-overthinker)
+- [A gift for someone starting over: new city, new job or a hard year behind them](https://www.agentskillpacks.com/guides/gift-for-someone-starting-over)
 - [A gift for someone who is always stressed, that does more than tell them to relax](https://www.agentskillpacks.com/guides/gift-for-someone-who-is-always-stressed)
+- [A gift for someone who loves psychology facts: a book that checks them](https://www.agentskillpacks.com/guides/gift-for-someone-who-loves-psychology)
+- [A gift for someone who loves strategy games and already owns them all](https://www.agentskillpacks.com/guides/gift-for-someone-who-loves-strategy-games)
 - [A gift for someone who wants to learn canning and the old kitchen skills, the safe way](https://www.agentskillpacks.com/guides/gift-for-someone-who-wants-to-learn-canning)
 - [A stranger in an online game is asking your child where they live. What do you do right now?](https://www.agentskillpacks.com/guides/stranger-in-online-game-asking-personal-info)
 - [A useful 18th birthday or graduation gift that won't end up in a drawer](https://www.agentskillpacks.com/guides/useful-18th-birthday-or-graduation-gift)
@@ -191,13 +235,16 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - [Afraid of making the wrong decision? Find out what you are scared of losing](https://www.agentskillpacks.com/guides/afraid-of-making-the-wrong-decision)
 - [AI gave a confidently wrong answer and it went to a client. Here is what to do now.](https://www.agentskillpacks.com/guides/ai-wrong-answer-went-to-client)
 - [Always running late even when you plan ahead? Why time slips away](https://www.agentskillpacks.com/guides/why-am-i-always-running-late)
+- [Applied to 100 jobs and heard nothing? How to find the broken step](https://www.agentskillpacks.com/guides/applied-to-100-jobs-and-heard-nothing)
 - [Are learning styles real? What the research says about visual and auditory learners](https://www.agentskillpacks.com/guides/are-learning-styles-real)
+- [Asked to do an unpaid assignment for a job interview? Where to draw the line](https://www.agentskillpacks.com/guides/unpaid-assignment-for-a-job-interview)
 - [Automation bias explained simply: why you go along with the AI even when you know better](https://www.agentskillpacks.com/guides/automation-bias-explained-simply)
 - [Bad decision or bad luck? How to judge a choice that went wrong](https://www.agentskillpacks.com/guides/bad-decision-or-bad-luck)
 - [Birthday book, photo book or card: which is the better 70th birthday gift?](https://www.agentskillpacks.com/guides/birthday-book-vs-photo-book-or-card)
 - [Blocked vs random practice: which one helps an adult learner more?](https://www.agentskillpacks.com/guides/blocked-vs-random-practice)
 - [Body doubling: what the research shows, and where it stops](https://www.agentskillpacks.com/guides/does-body-doubling-work)
 - [Can a small business compete with big companies? Here is where to start.](https://www.agentskillpacks.com/guides/can-a-small-business-compete-with-big-companies)
+- [Can employers tell if you used ChatGPT on your cover letter or resume?](https://www.agentskillpacks.com/guides/can-employers-tell-if-you-used-chatgpt)
 - [Can I stay on my parents' health insurance until 26? The rule and the end date](https://www.agentskillpacks.com/guides/stay-on-parents-health-insurance-until-26)
 - [Can I trust ChatGPT for business decisions, or only for advice?](https://www.agentskillpacks.com/guides/can-i-trust-chatgpt-for-business-decisions)
 - [Can one person really do a marketing department's work alone with AI?](https://www.agentskillpacks.com/guides/marketing-department-work-alone-with-ai)
@@ -214,16 +261,25 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - [Couples workbook or couples therapy: which one fits where you are right now?](https://www.agentskillpacks.com/guides/couples-workbook-vs-couples-therapy)
 - [Cyclic sighing, box breathing or slow paced breathing: which calms you down more](https://www.agentskillpacks.com/guides/physiological-sigh-vs-box-breathing)
 - [DARVO explained simply: why you raise a problem and end up apologizing](https://www.agentskillpacks.com/guides/darvo-explained-simply)
+- [Do 75% of resumes really get rejected by ATS software?](https://www.agentskillpacks.com/guides/do-75-percent-of-resumes-get-rejected-by-ats)
 - [Do brain supplements work? Thirteen popular ones checked against the human evidence](https://www.agentskillpacks.com/guides/do-brain-supplements-work)
 - [Do brain training games work, or do you just get better at the game?](https://www.agentskillpacks.com/guides/do-brain-training-games-work)
+- [Do hashtags still work on Instagram? What the platform has said since 2021](https://www.agentskillpacks.com/guides/do-hashtags-still-work-on-instagram)
+- [Do lucky charms really work? What happened when the study was repeated](https://www.agentskillpacks.com/guides/do-lucky-charms-work)
 - [Do you need lemon juice to can tomatoes? Yes, in every jar. Here is how much](https://www.agentskillpacks.com/guides/do-you-need-lemon-juice-to-can-tomatoes)
+- [Does adding a link hurt reach on X? Four dated statements and the 2026 code](https://www.agentskillpacks.com/guides/does-adding-a-link-hurt-reach-on-x)
+- [Does follower count affect reach? What TikTok, Instagram and X have said about small accounts](https://www.agentskillpacks.com/guides/does-follower-count-affect-reach)
 - [Does having your phone nearby hurt studying? The brain drain study, checked again](https://www.agentskillpacks.com/guides/does-your-phone-nearby-hurt-studying)
+- [Does power posing work? What happened when the famous study was run again](https://www.agentskillpacks.com/guides/does-power-posing-work)
 - [Does practicing in your head work? What three reviews of mental practice found](https://www.agentskillpacks.com/guides/does-mental-practice-work)
 - [Does splashing cold water on your face really calm you down?](https://www.agentskillpacks.com/guides/does-cold-water-on-your-face-calm-you-down)
 - [Does tai chi help balance, or is that just something people say?](https://www.agentskillpacks.com/guides/does-tai-chi-help-balance)
+- [Does tit for tat work with real people? How to answer when someone lets you down](https://www.agentskillpacks.com/guides/tit-for-tat-with-a-friend-or-coworker)
+- [Embarrassed yourself in front of everyone? Fewer people noticed than you think](https://www.agentskillpacks.com/guides/embarrassed-myself-in-front-of-everyone)
 - [Exercise for seniors with knee or hip problems, once your doctor says yes](https://www.agentskillpacks.com/guides/exercise-for-seniors-with-knee-or-hip-problems)
 - [First apartment at 18: what to know before you sign the lease](https://www.agentskillpacks.com/guides/first-apartment-before-signing-a-lease)
 - [First principles thinking explained simply, with a way to try it today](https://www.agentskillpacks.com/guides/first-principles-thinking-explained-simply)
+- [Foot-in-the-door vs door-in-the-face: which one held up when it was tested again?](https://www.agentskillpacks.com/guides/foot-in-the-door-vs-door-in-the-face)
 - [Free college classes for seniors by state: what the lists leave out](https://www.agentskillpacks.com/guides/free-college-classes-for-seniors-by-state)
 - [GEO vs SEO: what is the difference, and which one does a small business need?](https://www.agentskillpacks.com/guides/geo-vs-seo-whats-the-difference)
 - [Guilt-tripping family at the holidays: what they say, what it does, and what to say back](https://www.agentskillpacks.com/guides/guilt-tripping-family-at-holidays)
@@ -236,18 +292,27 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - [How late you can drink coffee and still sleep well, worked out from your bedtime](https://www.agentskillpacks.com/guides/how-late-can-you-drink-coffee-before-bed)
 - [How long should a practice session be, and how often should you practice?](https://www.agentskillpacks.com/guides/how-long-should-a-practice-session-be)
 - [How many tasks to put on today's list, and where the rest should go](https://www.agentskillpacks.com/guides/how-many-tasks-on-a-to-do-list)
+- [How often should a small business post on social media? What each platform has said](https://www.agentskillpacks.com/guides/how-often-should-a-small-business-post-on-social-media)
+- [How to ask someone for a job referral (message you can copy)](https://www.agentskillpacks.com/guides/how-to-ask-someone-for-a-job-referral)
+- [How to avoid overpaying at an auction (set this number before it starts)](https://www.agentskillpacks.com/guides/how-to-avoid-overpaying-at-an-auction)
 - [How to bring up a hard conversation with your partner without starting a fight](https://www.agentskillpacks.com/guides/start-hard-conversation-without-a-fight)
 - [How to build a memory palace when you have never tried one before](https://www.agentskillpacks.com/guides/how-to-build-a-memory-palace)
 - [How to build credit at 18 without falling into a credit card trap](https://www.agentskillpacks.com/guides/how-to-build-credit-at-18)
+- [How to divide a parent's belongings between siblings without a fight](https://www.agentskillpacks.com/guides/how-to-divide-belongings-between-siblings)
 - [How to get your website quoted in ChatGPT, Perplexity and Google AI answers](https://www.agentskillpacks.com/guides/how-to-get-quoted-in-ai-answers)
 - [How to keep a decision journal: what to write, and when to look back](https://www.agentskillpacks.com/guides/how-to-keep-a-decision-journal)
+- [How to lead a Bible study on the Gospels when you have never done it](https://www.agentskillpacks.com/guides/how-to-lead-a-gospel-discussion-for-the-first-time)
 - [How to make better decisions when you keep making the same kind of bad call](https://www.agentskillpacks.com/guides/how-to-make-better-decisions)
 - [How to make Claude Code ask before it changes your files](https://www.agentskillpacks.com/guides/make-claude-code-ask-before-changing-files)
+- [How to make friends in a new city when you know nobody](https://www.agentskillpacks.com/guides/make-friends-in-a-new-city)
 - [How to make jerky safely at home: the heat step most videos skip](https://www.agentskillpacks.com/guides/how-to-make-jerky-safely-at-home)
+- [How to message a hiring manager you have never met (three sentences)](https://www.agentskillpacks.com/guides/how-to-message-a-hiring-manager)
 - [How to pick a niche too small for big companies but big enough for you](https://www.agentskillpacks.com/guides/niche-too-small-for-big-companies)
 - [How to productize a service when you are the only one doing the work](https://www.agentskillpacks.com/guides/how-to-productize-a-service)
 - [How to run Claude Code on a schedule, and know the job actually ran](https://www.agentskillpacks.com/guides/run-claude-code-on-a-schedule)
 - [How to stop checking everything AI writes: what to check, what to skip](https://www.agentskillpacks.com/guides/stop-checking-everything-ai-writes)
+- [How to tell if a psychology study is reliable: five questions to ask before you share it](https://www.agentskillpacks.com/guides/how-to-tell-if-a-psychology-study-is-reliable)
+- [How to text someone you haven't talked to in years](https://www.agentskillpacks.com/guides/text-someone-you-havent-talked-to-in-years)
 - [How to think like Einstein: what he really did, and the parts the internet made up](https://www.agentskillpacks.com/guides/how-to-think-like-einstein)
 - [How to use ChatGPT to study without letting it do the learning for you](https://www.agentskillpacks.com/guides/use-chatgpt-to-study-without-it-doing-the-work)
 - [How to write a CLAUDE.md file for a small business, even if you don't code](https://www.agentskillpacks.com/guides/claude-md-for-a-small-business)
@@ -255,13 +320,20 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - [I'm a freelancer drowning in client emails. What do I do this morning?](https://www.agentskillpacks.com/guides/freelancer-drowning-in-client-emails)
 - [I'm healthy at 65. Can I wait and buy Medigap later? The six-month window that comes once](https://www.agentskillpacks.com/guides/medigap-open-enrollment-window)
 - [If AI does most of my work, what is left of me? What should I never hand to AI?](https://www.agentskillpacks.com/guides/what-work-should-i-never-hand-to-ai)
+- [Instagram reach suddenly dropped? Check two things before you change anything](https://www.agentskillpacks.com/guides/instagram-reach-suddenly-dropped)
 - [Is a family code word enough to keep your child safe from a stranger pickup?](https://www.agentskillpacks.com/guides/family-code-word-for-kids)
 - [Is a one-person million-dollar business realistic, or is it just a story people sell?](https://www.agentskillpacks.com/guides/is-a-one-person-million-dollar-business-realistic)
 - [Is my boss manipulating me, or am I reading too much into it?](https://www.agentskillpacks.com/guides/is-my-boss-manipulating-me)
 - [Is open-kettle canning safe? How it compares with oven, water-bath and pressure canning](https://www.agentskillpacks.com/guides/is-open-kettle-canning-safe)
 - [Is SEO dead now that people ask ChatGPT instead of Google?](https://www.agentskillpacks.com/guides/is-seo-dead-because-of-ai)
+- [Is success mostly luck or skill? What the studies really show](https://www.agentskillpacks.com/guides/is-success-luck-or-skill)
 - [Is the 10,000-hour rule true? What the violin study really found](https://www.agentskillpacks.com/guides/is-the-10000-hour-rule-true)
+- [Is the 8-second attention span real? Where the goldfish number came from](https://www.agentskillpacks.com/guides/is-the-8-second-attention-span-real)
+- [Is the Dunning-Kruger effect real? What the 1999 study showed and what later tests found](https://www.agentskillpacks.com/guides/is-the-dunning-kruger-effect-real)
 - [Is the egg float test accurate? What a floating egg really tells you](https://www.agentskillpacks.com/guides/is-the-egg-float-test-accurate)
+- [Is there a best time to post on social media? What the platforms have published](https://www.agentskillpacks.com/guides/is-there-a-best-time-to-post-on-social-media)
+- [Is willpower a limited resource? What three large tests of the battery idea found](https://www.agentskillpacks.com/guides/is-willpower-a-limited-resource)
+- [King James, Geneva or Douay-Rheims: how the old English Bibles differ](https://www.agentskillpacks.com/guides/king-james-vs-geneva-vs-douay-rheims-bible)
 - [Left a pot of stock out overnight to cool? What to do with it this morning](https://www.agentskillpacks.com/guides/left-stock-out-overnight-to-cool)
 - [Looking for a retirement gift for a woman that she will actually use?](https://www.agentskillpacks.com/guides/retirement-gift-for-a-woman)
 - [Looking for a safety book to give a child aged 8 to 12? What to look for, and how to read it together](https://www.agentskillpacks.com/guides/safety-book-gift-for-kids-8-to-12)
@@ -275,14 +347,19 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - [One-way vs two-way door decisions: which kind is the choice in front of you?](https://www.agentskillpacks.com/guides/one-way-vs-two-way-door-decisions)
 - [Original Medicare vs Medicare Advantage: how the two paths compare, side by side](https://www.agentskillpacks.com/guides/original-medicare-vs-medicare-advantage)
 - [Pressure canner altitude chart: what pressure to use, and when to get your dial gauge tested](https://www.agentskillpacks.com/guides/pressure-canner-altitude-dial-gauge-test)
+- [Questions to ask a private seller before you buy a used car](https://www.agentskillpacks.com/guides/questions-to-ask-a-private-seller-used-car)
 - [Questions to ask your partner to reconnect, and how to ask them so they work](https://www.agentskillpacks.com/guides/questions-to-ask-your-partner-to-reconnect)
 - [Recital, match or big game tomorrow? How to spend tonight before the day](https://www.agentskillpacks.com/guides/recital-or-match-tomorrow-how-to-practice-tonight)
+- [Rejected after the final interview: how to stop replaying it and use it](https://www.agentskillpacks.com/guides/rejected-after-the-final-interview)
+- [Roommates not doing their share of the chores? Why it happens and what works](https://www.agentskillpacks.com/guides/roommates-not-doing-their-share)
 - [Scared of the terminal? Here is why one wrong key won't break your computer](https://www.agentskillpacks.com/guides/scared-of-the-terminal)
 - [Seated vs standing tai chi: which one fits you right now?](https://www.agentskillpacks.com/guides/seated-vs-standing-tai-chi)
 - [Secrets vs. surprises: how to explain the difference to your child without scaring them](https://www.agentskillpacks.com/guides/secrets-vs-surprises-body-safety)
 - [Sent money to a scammer? What to do right now, step by step](https://www.agentskillpacks.com/guides/sent-money-to-a-scammer-what-now)
 - [Should a small business sound bigger, or say it's just you?](https://www.agentskillpacks.com/guides/should-a-small-business-sound-bigger)
 - [Should I automate this task, delegate it to AI, or just stop doing it?](https://www.agentskillpacks.com/guides/automate-or-delegate-a-task)
+- [Should you make the first offer in a negotiation, or wait for theirs?](https://www.agentskillpacks.com/guides/who-should-make-the-first-offer)
+- [Should you match a competitor's lower price, or hold yours?](https://www.agentskillpacks.com/guides/should-i-match-a-competitors-lower-price)
 - [Should you quit after investing so much? The sunk cost question, asked plainly](https://www.agentskillpacks.com/guides/should-i-quit-after-investing-so-much)
 - [Small business vs big company: who has the advantage, and where?](https://www.agentskillpacks.com/guides/small-business-vs-big-company-advantages)
 - [Small decisions take you forever? How to make everyday choices faster](https://www.agentskillpacks.com/guides/small-decisions-take-me-forever)
@@ -307,13 +384,18 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - [Turned 18 and forgot to register for Selective Service? What to do now](https://www.agentskillpacks.com/guides/forgot-to-register-for-selective-service)
 - [Turning your phone gray to scroll less: what the trials found](https://www.agentskillpacks.com/guides/does-grayscale-mode-reduce-screen-time)
 - [Value-based pricing vs hourly: which one should a freelancer use?](https://www.agentskillpacks.com/guides/value-based-pricing-vs-hourly)
+- [What are the differences between Matthew, Mark, Luke and John?](https://www.agentskillpacks.com/guides/differences-between-matthew-mark-luke-and-john)
 - [What changes legally when you turn 18, and what to do in that first week](https://www.agentskillpacks.com/guides/what-changes-legally-when-you-turn-18)
+- [What does "In my Father's house are many mansions" mean?](https://www.agentskillpacks.com/guides/in-my-fathers-house-are-many-mansions-meaning)
+- [What does "suffer the little children" mean?](https://www.agentskillpacks.com/guides/what-does-suffer-the-little-children-mean)
+- [What does mammon mean in "You cannot serve God and mammon"?](https://www.agentskillpacks.com/guides/what-does-mammon-mean-in-the-bible)
 - [What happened in 1957, month by month, from Elvis to Sputnik](https://www.agentskillpacks.com/guides/what-happened-in-1957-month-by-month)
 - [What is a widow's full retirement age for survivor benefits? It is not the one you read.](https://www.agentskillpacks.com/guides/widow-full-retirement-age-survivor-benefits)
 - [What is Claude Code, and can you use it if you don't write code?](https://www.agentskillpacks.com/guides/what-is-claude-code-for-non-coders)
 - [What not to hand to AI in your business, and what you can give it freely](https://www.agentskillpacks.com/guides/what-not-to-hand-to-ai)
 - [What things cost in 1957: milk, bread, eggs, gas and a stamp](https://www.agentskillpacks.com/guides/what-things-cost-in-1957)
 - [What to do 3 months before turning 65: a month-by-month Medicare checklist](https://www.agentskillpacks.com/guides/three-months-before-turning-65-checklist)
+- [What to give someone who got laid off (and what to leave in the shop)](https://www.agentskillpacks.com/guides/gift-for-someone-who-got-laid-off)
 - [What to say when someone gaslights you, right now, in the middle of it](https://www.agentskillpacks.com/guides/what-to-say-when-someone-gaslights-you)
 - [What to sell after your first digital product, so the second one sells the first](https://www.agentskillpacks.com/guides/what-to-sell-after-your-first-digital-product)
 - [What to teach kids about strangers, now that "stranger danger" is out](https://www.agentskillpacks.com/guides/what-to-teach-kids-about-strangers)
@@ -322,13 +404,17 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - [When to stop HSA contributions before Medicare: the six months that reach backward](https://www.agentskillpacks.com/guides/hsa-contributions-before-medicare)
 - [Which mental models actually work, and which are just famous quotes?](https://www.agentskillpacks.com/guides/which-mental-models-actually-work)
 - [Which parts of client work can AI deliver, and which parts must stay yours?](https://www.agentskillpacks.com/guides/what-ai-should-deliver-in-client-work)
+- [Which states require a salary range in job postings?](https://www.agentskillpacks.com/guides/which-states-require-salary-in-job-postings)
 - [Why do ChatGPT emails sound generic? A one-line prompt vs a real brief](https://www.agentskillpacks.com/guides/chatgpt-emails-sound-generic)
+- [Why do good things always happen to other people?](https://www.agentskillpacks.com/guides/why-does-everyone-else-get-lucky)
+- [Why do some churches say debts and others say trespasses in the Lord's Prayer?](https://www.agentskillpacks.com/guides/why-some-churches-say-debts-and-others-trespasses)
 - [Why is my first paycheck so much smaller than I expected?](https://www.agentskillpacks.com/guides/first-paycheck-smaller-than-expected)
 - [Why isn't my local business showing up when people ask AI for someone near them?](https://www.agentskillpacks.com/guides/local-business-not-showing-in-ai-answers)
 - [Wide awake at 3 AM with your mind racing? What to do right now](https://www.agentskillpacks.com/guides/woke-up-at-3am-cant-fall-back-asleep)
 - [You and your partner don't really talk anymore. Is that normal, and how do you start again?](https://www.agentskillpacks.com/guides/we-dont-talk-anymore)
 - [You bill by the hour, you are fully booked, and your freelance income stopped growing](https://www.agentskillpacks.com/guides/hourly-freelance-income-stopped-growing)
 - [You bought something to work on your relationship. How to ask a skeptical partner to try it.](https://www.agentskillpacks.com/guides/ask-skeptical-partner-to-work-on-relationship)
+- [You do all the extra work but never get promoted. Which tasks count?](https://www.agentskillpacks.com/guides/do-extra-work-but-never-get-promoted)
 - [You feel dumber, or less sure of yourself, since you started relying on AI. You are not imagining it.](https://www.agentskillpacks.com/guides/feel-dumber-after-relying-on-ai)
 - [You had it perfect last night. Why did it fall apart when it counted?](https://www.agentskillpacks.com/guides/practiced-it-perfectly-then-messed-it-up)
 - [You have to make a decision by tomorrow and you still can't choose](https://www.agentskillpacks.com/guides/have-to-make-a-decision-by-tomorrow)
@@ -352,6 +438,7 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - [Your Medicare premium letter says you owe more because of income you no longer have](https://www.agentskillpacks.com/guides/irmaa-letter-medicare-premium-too-high)
 - [Your partner won't go to couples therapy. What you can do instead.](https://www.agentskillpacks.com/guides/partner-wont-go-to-couples-therapy)
 - [Your widow's benefit stopped growing even though you waited. Here is the cap nobody explained.](https://www.agentskillpacks.com/guides/widow-benefit-capped-husband-claimed-early)
+- [YouTube Shorts vs long videos: do Shorts hurt a small channel?](https://www.agentskillpacks.com/guides/youtube-shorts-vs-long-videos)
 
 ## Blog
 
@@ -433,4 +520,4 @@ Live page: https://ismailgunaydn.github.io/agentskillpacks/
 - [İsmail Günaydın (founder)](https://www.ismailgunaydin.com/)
 
 ---
-Updated 2026-12-14. Prices and details are kept current on https://www.agentskillpacks.com.
+Updated 2026-12-29. Prices and details are kept current on https://www.agentskillpacks.com.
